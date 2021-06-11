@@ -9,3 +9,5 @@ Iconen breken de inhoud visueel op, waardoor het lezen minder intimiderend wordt
 ## 2. Doel en plaatsing
 
 ## 3. Kies je style
+
+**Bron:** How To Use Icons To Support Content In Web Design. (2009, 4 maart). Smashing Magazine. https://www.smashingmagazine.com/2009/03/how-to-use-icons-to-support-content-in-web-design/

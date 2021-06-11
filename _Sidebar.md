@@ -6,11 +6,11 @@
 ## 📗 Week 2
 * [Aantekeningen Build in Amsterdam](https://github.com/HappyPantss/weekly-nerd-2021/wiki/aantekeningen-bia)
 * [Aantekeningen Triple](https://github.com/HappyPantss/weekly-nerd-2021/wiki/aantekeningen-triple)
-* [Vraag 2](https://github.com/HappyPantss/weekly-nerd-2021/wiki/aantekeningen-vraag-2)
+* [Vraag 2](https://github.com/HappyPantss/weekly-nerd-2021/wiki/vraag-2)
 
 ## 📙 Week 3
 * [Aantekeningen Mirabeau](https://github.com/HappyPantss/weekly-nerd-2021/wiki/aantekeningen-mirabeau)
-* [Vraag 3](https://github.com/HappyPantss/weekly-nerd-2021/wiki/aantekeningen-vraag-3)
+* [Vraag 3](https://github.com/HappyPantss/weekly-nerd-2021/wiki/vraag-3)
 
 ## 📝 Artikelen
 * [Artikel 1](https://github.com/HappyPantss/weekly-nerd-2021/wiki/artikel-1)
