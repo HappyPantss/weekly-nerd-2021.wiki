@@ -16,7 +16,7 @@ The front-end experience developer (FXD)
 
 The profile
 -	Expertise in front-end development
-o	T-shaped T-shaped front-end developer
+-	T-shaped T-shaped front-end developer
 -	Knowledge in visual design
 -	Knowledge in interaction design
 
@@ -50,16 +50,16 @@ For Lely Used the final design is in the browser. (That’s the single source of
 “Good ol’ progressive enhancement”
 We always build progressively enhanced
 -	HTML (structure)
-o	Accessibility
-o	SEO
-o	Stop reinventing the wheel
+-	Accessibility
+-	SEO
+-	Stop reinventing the wheel
 -	CSS (presentational)
-o	Enhance UX (progressively)
-o	Mobile first
+-	Enhance UX (progressively)
+-	Mobile first
 -	JS (Behavioral)
-o	Enhance UX (progressively)
-o	Always vanilla, unless there is a need for a SPA framework (e.g. Reat.js)
-o	Performance focused
+-	Enhance UX (progressively)
+-	Always vanilla, unless there is a need for a SPA framework (e.g. Reat.js)
+-	Performance focused
 
 Server-side rendered website/application
 Sitecore (ipv Node.js)
@@ -82,7 +82,7 @@ We can now have the benefits of botg SSR and CSR
 High level overview of what we’re focusing on today
 -	Render the page on the server (SSG or SSR)
 -	Hydrate the page on the front-end
-o	Similar to how React.js loads in the DOM, but the Dom is not empty (smart loading)
+-	Similar to how React.js loads in the DOM, but the Dom is not empty (smart loading)
 
 Other features we didn’t cover (and roadmap)
 -	SSR (serverless), SSG or mixture
@@ -95,8 +95,8 @@ Other features we didn’t cover (and roadmap)
 What should I take away from this?
 -	Always build progressively enhanced
 -	(SPA) Frameworks are absolutely fine
-o	Use when it makes sense for your project
-o	Research how to still support each layer
-o	They’re just abstractions, learn the foundation
+-	Use when it makes sense for your project
+-	Research how to still support each layer
+-	They’re just abstractions, learn the foundation
 -	Separate hype with proven and well supported frameworks
 
