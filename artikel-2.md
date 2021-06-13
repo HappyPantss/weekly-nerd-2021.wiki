@@ -77,7 +77,19 @@ Voorbeeld na de update:
 Nadat je het CSS bestand hebt bijgewerkt, moet je het uploaden naar je website (server).
 
 ### Stap 5: Gebruik het custom font in je CSS decleratie
-Nu je Cascading Style Sheet.
+Nu je Cascading Style Sheet en font bestanden naar je server zijn geüpload, kun je je custom font n je CSS gaan gebruiken.
+
+Dit kan op meerdere manieren worden gedaan, waaronder het toevoegen van declaraties voor de hele site aan je CSS main file.
+
+Voorbeeld:
+
+```CSS
+h1 {
+    font-family: 'CustomFont', Arial, sans-serif;
+    font-weight:normal;
+    font-style:normal;
+}
+```
 
 **Bron:** 
 Westfall, P. (2018, 5 oktober). The Easy Way to Add Fonts to Your Website (Including Custom Fonts). Pagecloud.com. https://www.pagecloud.com/blog/how-to-add-custom-fonts-to-any-website
